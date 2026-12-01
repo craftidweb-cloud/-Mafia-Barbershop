@@ -1,4 +1,5 @@
 <?php
+// ===== KONFIGURASI (edit di sini) =====
 $wa_number = '628xxxxxxxxxx'; // GANTI: nomor WhatsApp format 62, tanpa + dan 0 depan
 $ig_url    = 'https://instagram.com/mafiabarbershop_';
 $maps_url  = 'https://www.google.com/maps/search/?api=1&query=' . urlencode('Mafia Barbershop Jl. Danau Sentarum 33 Pontianak');
